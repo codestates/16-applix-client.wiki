@@ -1,0 +1,16 @@
+[**🍎 소개**](https://github.com/codestates/16-applix-client/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+
+**🍎 팀**
+  - Worklog
+  - Team Rule
+
+**🌟 기획**
+  - Requirements
+  - DB shema
+  - Wireframe
+  - UI Design
+  - Final App View
+  - API
+  - FlowChart
+
+**🔧 기술 레퍼런스**
