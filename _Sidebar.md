@@ -6,7 +6,7 @@
 
 **🌟 기획**
   - [Requirements](https://github.com/codestates/16-applix-client/wiki/Requirements)
-  - Wireframe
+  - [Wireframe](https://github.com/codestates/16-applix-client/wiki/WIreframe)
   - FlowChart
   - DB shema
   - API
