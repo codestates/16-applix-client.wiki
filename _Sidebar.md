@@ -6,11 +6,11 @@
 
 **🌟 기획**
   - [Requirements](https://github.com/codestates/16-applix-client/wiki/Requirements)
-  - DB shema
   - Wireframe
+  - FlowChart
+  - DB shema
+  - API
   - UI Design
   - Final App View
-  - API
-  - FlowChart
 
 **🔧 기술 레퍼런스**
