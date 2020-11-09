@@ -13,14 +13,18 @@
 
 - Position : Front-End <br />
 - Stack : NODE js, React<br />
-- Contributions :
+- Contributions
+  - Basic
+    - 아이디어 기획
 </details>
 <details>
 <summary>박미진</summary>
 
 - Position : Back-End<br />
 - Stack : NODE js, EXPRESS, MYSql, Sequelize, React<br />
-- Contributions :
+- Contributions
+  - Basic
+    - 아이디어 기획
 </details>
 <details>
 <summary>김종관</summary>
