@@ -2,7 +2,7 @@
 
 **🍎 팀**
   - [Worklog](https://github.com/codestates/16-applix-client/wiki/Worklog)
-  - Team Rule
+  - [Team Rule](https://github.com/codestates/16-applix-client/wiki/Team-Rule)
 
 **🌟 기획**
   - Requirements
