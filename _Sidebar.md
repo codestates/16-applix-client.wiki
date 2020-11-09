@@ -5,7 +5,7 @@
   - [Team Rule](https://github.com/codestates/16-applix-client/wiki/Team-Rule)
 
 **🌟 기획**
-  - Requirements
+  - [Requirements](https://github.com/codestates/16-applix-client/wiki/Requirements)
   - DB shema
   - Wireframe
   - UI Design
