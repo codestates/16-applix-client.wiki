@@ -10,7 +10,7 @@
   - [FlowChart](https://github.com/codestates/16-applix-client/wiki/FlowChart)
   - [DB shema](https://github.com/codestates/16-applix-client/wiki/DB-shema)
   - [Component](https://github.com/codestates/16-applix-client/wiki/Component)
-  - API
+  - [API](https://github.com/codestates/16-applix-client/wiki/API)
   - UI Design
   - Final App View
 
