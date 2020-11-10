@@ -1,1 +1,1 @@
-![My First Board (2)](https://user-images.githubusercontent.com/66121666/98628890-f63aa780-235a-11eb-8fc7-3d959a7f3196.jpg)
+![Untitled](https://user-images.githubusercontent.com/66121666/98629709-d310f780-235c-11eb-8df9-3b71d94e21b6.png)
