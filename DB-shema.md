@@ -1,1 +1,1 @@
-![Untitled](https://user-images.githubusercontent.com/66121666/98629709-d310f780-235c-11eb-8df9-3b71d94e21b6.png)
+![최종스키마](https://user-images.githubusercontent.com/66121666/98630215-f5efdb80-235d-11eb-9d83-5c539da7b38c.png)
