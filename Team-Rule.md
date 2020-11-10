@@ -59,7 +59,7 @@
 ### Basic Rule
 - 아침/저녁 진행사항 브리핑
 - 기본 수면 시간 지키기
-- 모각코 - 행아웃
+- 모각코 - [참여](https://meet.google.com/gfa-whrq-ddj)
 - 에러핸들링
   - 시간 지연(30분 초과) 시, 상황 보고를 통한 팀 내 협업 진행
   - 구글링,Stackoverflow
