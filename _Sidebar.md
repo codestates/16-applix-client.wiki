@@ -9,6 +9,7 @@
   - [Wireframe](https://github.com/codestates/16-applix-client/wiki/WIreframe)
   - FlowChart
   - DB shema
+  - Component
   - API
   - UI Design
   - Final App View
