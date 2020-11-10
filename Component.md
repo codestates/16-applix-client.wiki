@@ -19,5 +19,5 @@
 │        ├── index.js
 │        └── package.json
 │
-└.gitignore   # gitignore를 이용해서 node_modules가 repository에 포함되지 않도록 하세요
+└.gitignore   # node_modules, env 등 포함되지 않게 설정요망
 ```
