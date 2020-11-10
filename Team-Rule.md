@@ -4,6 +4,23 @@
 - S3 : http://applix-client.s3-website.ap-northeast-2.amazonaws.com
 - EC2 :
 
+## branch 이름 형식
+
+#을 쓰면 branch 삭제/수정이 안 됩니다. 사용x
+
+- 새로 기능구현 : feat번호/기능
+
+```js
+$ git checkout -b "feat11/login"
+```
+
+- 재수정 : feat번호/edit/
+
+```js
+$ git checkout -b "feat11/edit"
+```
+- [참고자료](https://hyeran-story.tistory.com/99)
+
 ## PR 형식 - upsteam 에 보내는 거
 
 - [Server] / (feature) #번호 : 기능 / 작성자 ex) [Server] / (feature) #1 : EC2 셋업 / 박미진
@@ -53,21 +70,6 @@ $ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완�
 - Sprint: `Sprint__NUMBER__`
 - Urgency: `High`, `Middle`, `Low`
 ```
-
-### branch 이름 형식
-
-- 새로 기능구현 : #feat번호/기능
-
-```js
-$ git checkout -b "#11/login"
-```
-
-- 재수정 : #feat번호/edit/
-
-```js
-$ git checkout -b "#11/edit"
-```
-- [참고자료](https://hyeran-story.tistory.com/99)
 
 ### 변수 이름 - Camel-case
 - clientLogin
