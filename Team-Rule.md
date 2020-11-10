@@ -1,18 +1,29 @@
 # Team Rules
 
-## PR 형식
-- [Client] / #88 / edit: readme
+## PR 형식 - upsteam 에 보내는 거
+
+- [Server] / (feature) #번호 : 기능 / 작성자 ex) [Server] / (feature) #1 : EC2 셋업 / 박미진
+- [Client] / (feature) #번호 : 기능 / 작성자 ex) [Client] / (feature) #1 : S3 셋업 / 정현택
 
 ## Commit message 형식 - :zap:gitmoji:fire:
-- [title] / body
-- edit: readme
+
+```js
+$ git commit -m "Completed : #13 togglebutton" // 13 토글기능 기능을 완료했습니다.
+```
+- Completed : #피쳐번호 기능  : 완료
+- Doing : #피쳐번호 기능 : 하는 중(미완료) - 어떤 기능 구현 중
+- Modify : #피쳐번호 기능  : 기존 수정 전 -> 수정 후
+- Edit 횟수 : #피쳐번호 기능  : 기능 재수정 
+
+- 안에 내용 기재할 시, 기능 구현에 대한 디테일은 자유롭게 작성
+
 - [참고 자료](https://gitmoji.carloscuesta.me/)
 
 ## Issue 형식
 - [title] / body
 - issue Card
 
-```js
+```
 ### ISSUE
 - Group:  `client`, `server`, `sr`
 - Type: `bug`, `feature`, `delete`
@@ -40,8 +51,18 @@
 ```
 
 ### branch 이름 형식
-- feat / login
-- fix / readme
+
+- 새로 기능구현 : #feat번호/기능
+
+```js
+$ git checkout -b "#11/login"
+```
+
+- 재수정 : #feat번호/edit/
+
+```js
+$ git checkout -b "#11/edit"
+```
 - [참고자료](https://hyeran-story.tistory.com/99)
 
 ### 변수 이름 - Camel-case
@@ -49,6 +70,7 @@
 
 ### 파일 & 생성자 이름 - Pascal-case
 - ClientSide
+ex) Home.js / MovieList.js
 
 ### node & npm 버전 통일
 - Node v 12.18.3
@@ -57,9 +79,15 @@
 ***
 
 ### Basic Rule
+> 모각코 - [참여](https://meet.google.com/gfa-whrq-ddj)
+
 - 아침/저녁 진행사항 브리핑
+
+- 회의 지각 금지(1분당 100만원)
+  - 아침 : 10시~11시  Standup meeting
+  - 오후 : 5시~6시 Code Review & 진행사항 파악
+
 - 기본 수면 시간 지키기
-- 모각코 - [참여](https://meet.google.com/gfa-whrq-ddj)
 - 에러핸들링
   - 시간 지연(30분 초과) 시, 상황 보고를 통한 팀 내 협업 진행
   - 구글링,Stackoverflow
