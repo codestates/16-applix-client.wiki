@@ -8,7 +8,7 @@
   - [Requirements](https://github.com/codestates/16-applix-client/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/16-applix-client/wiki/WIreframe)
   - FlowChart
-  - DB shema
+  - [DB shema](https://github.com/codestates/16-applix-client/wiki/DB-shema)
   - [Component](https://github.com/codestates/16-applix-client/wiki/Component)
   - API
   - UI Design
