@@ -14,4 +14,4 @@
   - UI Design
   - Final App View
 
-**🔧 기술 레퍼런스**
+[**🔧 기술 레퍼런스**](https://github.com/codestates/16-applix-client/wiki/References)
