@@ -1,5 +1,9 @@
 # Team Rules
 
+[배포주소]
+- S3 : http://applix-client.s3-website.ap-northeast-2.amazonaws.com
+- EC2 :
+
 ## PR 형식 - upsteam 에 보내는 거
 
 - [Server] / (feature) #번호 : 기능 / 작성자 ex) [Server] / (feature) #1 : EC2 셋업 / 박미진
