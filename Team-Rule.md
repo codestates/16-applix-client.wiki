@@ -4,7 +4,7 @@
 
 [배포주소]
 - S3 : http://applix-client.s3-website.ap-northeast-2.amazonaws.com
-- EC2 : 3.35.208.49:5000
+- EC2 : http://3.35.208.49:5000
 - Test
 ```
 id : 1
