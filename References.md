@@ -12,6 +12,7 @@ API 관련
 
 - 네이버 api : https://developers.naver.com/docs/search/movie/
 - 카카오 지도 api : https://apis.map.kakao.com/web/
+- 구글 지도 api : https://cloud.google.com/maps-platform/products?hl=ko
 ***
 
 소셜로그인 관련
