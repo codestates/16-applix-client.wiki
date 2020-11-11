@@ -5,9 +5,13 @@ References
 |TOPIC | URL|
 |:---:|:----:|
 |Commitmessage|https://gitmoji.carloscuesta.me/|
-|Naver API | https://developers.naver.com/docs/search/movie/|
 |express-session | https://github.com/expressjs/session|
 
+***
+API 관련
+
+- 네이버 api : https://developers.naver.com/docs/search/movie/
+- 카카오 지도 api : https://apis.map.kakao.com/web/
 ***
 
 소셜로그인 관련
