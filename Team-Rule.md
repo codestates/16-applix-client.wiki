@@ -1,4 +1,6 @@
 # Team Rules
+[모각코]
+- [미팅룸 링크](https://meet.google.com/gfa-whrq-ddj)
 
 [배포주소]
 - S3 : http://applix-client.s3-website.ap-northeast-2.amazonaws.com
@@ -82,15 +84,12 @@ ex) Home.js / MovieList.js
 - Node v 12.18.3
 - NPM v 6.14.8
 
-***
 
 ### Basic Rule
-> 모각코 - [참여](https://meet.google.com/gfa-whrq-ddj)
-
 - 아침/저녁 진행사항 브리핑
 
 - 회의 지각 금지(1분당 100만원)
-  - 아침 : 10시~11시  Standup meeting
+  - 아침 : 10시~10시 30분  Standup meeting
   - 오후 : 5시~6시 Code Review & 진행사항 파악
 
 - 기본 수면 시간 지키기
