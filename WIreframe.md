@@ -17,3 +17,14 @@
 
 ## 마이페이지 / 정보변경
 ![mypage_modify](https://user-images.githubusercontent.com/66121666/98741816-aa3a4200-23f0-11eb-985b-c233c4d35a0d.jpg)
+
+***
+## 영화목록
+![movielist](https://user-images.githubusercontent.com/66121666/98772528-3ae14400-242a-11eb-86ba-9f673394917a.jpg)
+
+## 게시판 메인 페이지
+![boardlist](https://user-images.githubusercontent.com/66121666/98772526-39178080-242a-11eb-82d2-6d78fe093968.jpg)
+
+## 게시판 / 특정 글 표시
+![boardlist_details](https://user-images.githubusercontent.com/66121666/98772527-3a48ad80-242a-11eb-882c-2618f58c70fc.jpg)
+
