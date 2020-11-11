@@ -13,7 +13,13 @@
 │   ├── /public      # create-react-app이 만들어낸 파일, yarn/npm start로 실행할 시에 쓰입니다
 │   └── /src         # React 컴포넌트가 들어가는 폴더
 │        ├── pages          # 서브 분기 파일
-│        ├── components     # 상세페이지 파일 및 CSS 파일
+│             ├── Main.js   # 웹페이지 메인(HOME)
+│             ├── Login.js  # 로그인 페이지
+│             └── error.css # 유효성검사 관련 error css 파일
+│        ├── components           # 상세페이지 파일 및 CSS 파일
+│             ├── Nav.js & css          # 메뉴 파일
+│             ├── Logininput.js & css   # 로그인 input 폼
+│             ├── Logout.js & css       # 로그아웃 페이지(모달)
 │        ├── App.js
 │        ├── App.css
 │        ├── index.js
