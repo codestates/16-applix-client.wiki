@@ -14,7 +14,7 @@
 | Field     | Type         | Null | Key | Default | Extra          |
 | --------- | ------------ | ---- | --- | ------- | -------------- |
 | id        | int          | NO   | PRI | NULL    | auto_increment |
-| username  | varchar(255) | NO   |     | NULL    |                |
+| nickname  | varchar(255) | NO   |     | NULL    |                |
 | email     | varchar(255) | NO   |     | NULL    |                |
 | password  | varchar(255) | NO   |     | NULL    |                |
 | createdAt | datetime     | NO   |     | NULL    |                |
