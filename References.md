@@ -31,6 +31,12 @@ Color Tool - Material Design](https://material.io/resources/color/#!/?view.left=
 - [ant.design](https://ant.design/components/overview/)
 
 ***
+tocken(JWT) & 암호화 관련
 
+- [
+ᅟHook- handsontable](https://handsontable.com/docs/8.2.0/tutorial-introduction.html)
+- [JWT](https://www.npmjs.com/package/jsonwebtoken )
+
+***
 기타 참조
 - [Git flow와 자주사용되는 git 명령어들](https://www.holaxprogramming.com/2018/11/01/git-commands/)
