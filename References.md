@@ -33,8 +33,7 @@ Color Tool - Material Design](https://material.io/resources/color/#!/?view.left=
 ***
 tocken(JWT) & 암호화 관련
 
-- [
-ᅟHook- handsontable](https://handsontable.com/docs/8.2.0/tutorial-introduction.html)
+- [Hook- handsontable](https://handsontable.com/docs/8.2.0/tutorial-introduction.html)
 - [JWT](https://www.npmjs.com/package/jsonwebtoken )
 
 ***
