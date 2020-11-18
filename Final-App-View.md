@@ -3,7 +3,7 @@
 <details>
 <summary>Home</summary>
 - 첫 접속 화면<br>
-![applix](https://user-images.githubusercontent.com/66121666/99513113-a187d400-29cd-11eb-9f87-653f6025b377.gif)
+![접속화면](https://user-images.githubusercontent.com/66121666/99513113-a187d400-29cd-11eb-9f87-653f6025b377.gif)
 
 </details>
 <details>
