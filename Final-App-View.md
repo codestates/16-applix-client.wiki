@@ -35,5 +35,16 @@
 - 회원정보를 변경하기 전 비밀번호 검사
 </details>
 <details>
+<summary>modifyinfo : 회원정보 변경 페이지</summary>
+- 회원정보 변경 관련 유효성 검사
+- 회원정보 변경 성공 화면
+</details>
+<details>
+<summary>signup : 회원가입 페이지</summary>
+- 회원가입 유효성검사
+- 회원가입 중복 가입 방지
+- 회원가입 성공 화면
+</details>
+<details>
 <summary>반응형 웹 구현</summary>
 </details>
