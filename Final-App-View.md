@@ -1,62 +1,83 @@
 # Final App View
 **토글을 눌러주세요!**
 <details>
-<summary>Home</summary>
+<summary><b>Home</b></summary>
 - 첫 접속 화면<br>
-![접속화면](https://user-images.githubusercontent.com/66121666/99513113-a187d400-29cd-11eb-9f87-653f6025b377.gif)
-
+<img src="https://user-images.githubusercontent.com/66121666/99513113-a187d400-29cd-11eb-9f87-653f6025b377.gif" width="550" height="520">
 </details>
 <details>
-<summary>About 페이지</summary>
-- 애플리케이션 About 페이지 접속 화면
-![applix_02_main](https://user-images.githubusercontent.com/66121666/99513120-a3519780-29cd-11eb-8026-da89cc02141c.gif)
+<summary><b>About 페이지</b></summary>
+<br>
+- 애플리케이션 About 페이지 접속 화면<br>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513120-a3519780-29cd-11eb-8026-da89cc02141c.gif" width="546" height="524">
 </details>
 <details>
-<summary>Board : 모임게시글 페이지</summary>
+<summary><b>Board : 모임게시글 페이지</b></summary>
+<br>
 - 게시글 리스트 출력 및 특정 게시글 보기<br>
-![applix_03_board_viewpost](https://user-images.githubusercontent.com/66121666/99513145-a9477880-29cd-11eb-91c6-96d05bbab540.gif)
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513145-a9477880-29cd-11eb-91c6-96d05bbab540.gif" width="546" height="524">
+<br>
 - 새로운 게시글 쓰기<br>
-![applix_03_board_newpost](https://user-images.githubusercontent.com/66121666/99513143-a8aee200-29cd-11eb-95b7-e7d5be1d1b49.gif)
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513143-a8aee200-29cd-11eb-95b7-e7d5be1d1b49.gif" width="546" height="524">
 </details>
 <details>
-<summary>Movielist : 영화목록 페이지</summary>
+<summary><b>Movielist : 영화목록 페이지</b></summary>
+<br>
 - 영화 검색 : 장르 선택 유무 활용 가능 & 결과 화면<br>
-![applix_04_movie_search](https://user-images.githubusercontent.com/66121666/99513156-aba9d280-29cd-11eb-988d-a39fd95c658c.gif)
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513156-aba9d280-29cd-11eb-988d-a39fd95c658c.gif" width="546" height="524">
+<br>
 - 영화 찜하기 기능<br>
-![applix_04_movie_wish_success](https://user-images.githubusercontent.com/66121666/99513174-aea4c300-29cd-11eb-8451-e6ff7218134a.gif)
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513174-aea4c300-29cd-11eb-8451-e6ff7218134a.gif" width="546" height="524">
+<br>
 - 영화 유효성 검사 : 검색어가 비었을 때, 중복된 찜하기일 떄<br>
-![applix_04_movie_search_emptysearch](https://user-images.githubusercontent.com/66121666/99513165-ad739600-29cd-11eb-98d6-40f75723c27c.gif)
-![applix_04_movie_search_logincheck](https://user-images.githubusercontent.com/66121666/99513168-ae0c2c80-29cd-11eb-87b1-5dc9aaf27e2e.gif)
-![applix_04_movie_wish_vaildcheck](https://user-images.githubusercontent.com/66121666/99513181-b06e8680-29cd-11eb-9219-8994eae9c4d8.gif)
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513165-ad739600-29cd-11eb-98d6-40f75723c27c.gif" width="546" height="524">
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513168-ae0c2c80-29cd-11eb-87b1-5dc9aaf27e2e.gif" width="546" height="524">
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513181-b06e8680-29cd-11eb-9219-8994eae9c4d8.gif" width="546" height="524">
+<br>
 </details>
 <details>
-<summary>Login : 로그인 페이지</summary>
-![applix_05_login](https://user-images.githubusercontent.com/66121666/99513186-b1071d00-29cd-11eb-9e03-a087ee44a3c9.gif)
-
+<summary><b>Login : 로그인 페이지</b></summary>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513186-b1071d00-29cd-11eb-9e03-a087ee44a3c9.gif" width="546" height="524">
+<br>
 - 로그인 유효성 검사<br>
-![applix_05_login_vaild](https://user-images.githubusercontent.com/66121666/99513194-b2384a00-29cd-11eb-8e4b-c808496fcaad.gif)
-
+<img src="https://user-images.githubusercontent.com/66121666/99513194-b2384a00-29cd-11eb-8e4b-c808496fcaad.gif" width="546" height="524">
+<br>
 - 아이디 기억하기 기능 구현<br>
-![applix_05_login_remember](https://user-images.githubusercontent.com/66121666/99513190-b1071d00-29cd-11eb-8c17-97c925a57570.gif)
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513190-b1071d00-29cd-11eb-8c17-97c925a57570.gif" width="546" height="524">
 </details>
 <details>
-<summary>Mypage : 마이 페이지</summary>
+<summary><b>Mypage : 마이 페이지</b></summary>
+<br>
 - 로그인 성공 후 마이페이지 접속화면<br>
-![applix_06_mypage](https://user-images.githubusercontent.com/66121666/99513196-b2d0e080-29cd-11eb-88d5-e7791a6dabce.gif)
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513196-b2d0e080-29cd-11eb-88d5-e7791a6dabce.gif" width="546" height="524">
 </details>
 <details>
-<summary>checkpassword : 회원정보 변경 접속 전 페이지</summary>
+<summary><b>checkpassword : 회원정보 변경 접속 전 페이지</b></summary>
 - 회원정보를 변경하기 전 비밀번호 검사
 </details>
 <details>
-<summary>modifyinfo : 회원정보 변경 페이지</summary>
-![applix_06_mypage_modifyinfo](https://user-images.githubusercontent.com/66121666/99513198-b3697700-29cd-11eb-9b20-3b880814d334.gif)
-- 회원정보 변경 관련 유효성 검사
-![applix_06_mypage_vaildcheck](https://user-images.githubusercontent.com/66121666/99513203-b4020d80-29cd-11eb-8820-fea1f86ec263.gif)
+<summary><b>modifyinfo : 회원정보 변경 페이지</b></summary>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513198-b3697700-29cd-11eb-9b20-3b880814d334.gif" width="546" height="524">
+<br>
+- 회원정보 변경 관련 유효성 검사<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513203-b4020d80-29cd-11eb-8820-fea1f86ec263.gif" width="546" height="524">
 </details>
 <details>
-<summary>signout : 로그아웃 페이지</summary>
-![applix_07_logout](https://user-images.githubusercontent.com/66121666/99513205-b49aa400-29cd-11eb-8e0d-9766f5452afb.gif)
+<summary><b>signout : 로그아웃 페이지</b></summary>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99513205-b49aa400-29cd-11eb-8e0d-9766f5452afb.gif" width="546" height="524">
 </details>
 <details>
 <summary>signup : 회원가입 페이지</summary>
