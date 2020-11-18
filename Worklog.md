@@ -18,6 +18,7 @@
    - 모달창 구현
      - 로그아웃
      - 에러메세지
+   - JWT 토큰 인증 및 브라우저 내 저장 구현
    - input 키 이벤트 구현
 </details>
 <details>
@@ -45,21 +46,23 @@
 <summary>박미진</summary>
 
 - Position : Back-End<br />
-- Stack : NODE js, EXPRESS, MYSql, Sequelize, React<br />
+- Stack : NODE js, EXPRESS, MYSql, Sequelize, JWT<br />
 - Contributions
   - Basic
     - 아이디어 기획
     - DB 스키마 디자인
+    - JWT 토큰 인증 구현
 </details>
 <details>
 <summary>김종관</summary>
 
 - Position : Back-End<br />
-- Stack : NODE js, EXPRESS, MYSql, Sequelize, React<br />
+- Stack : NODE js, EXPRESS, MYSql, Sequelize, JWT<br />
 - Contributions
   - Basic
     - 아이디어 기획
     - API 문서 기획 및 작성
+    - JWT 토큰 인증 구현
 </details>
 
 
