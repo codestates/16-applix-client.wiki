@@ -64,7 +64,9 @@
 </details>
 <details>
 <summary><b>checkpassword : 회원정보 변경 접속 전 페이지</b></summary>
-- 회원정보를 변경하기 전 비밀번호 검사
+<br>
+<https://user-images.githubusercontent.com/66121666/99522687-4eb41980-29d9-11eb-9cf6-8f762919cd93.gif" width="546" height="524">
+<br>
 </details>
 <details>
 <summary><b>modifyinfo : 회원정보 변경 페이지</b></summary>
@@ -80,11 +82,21 @@
 <img src="https://user-images.githubusercontent.com/66121666/99513205-b49aa400-29cd-11eb-8e0d-9766f5452afb.gif" width="546" height="524">
 </details>
 <details>
-<summary>signup : 회원가입 페이지</summary>
-- 회원가입 유효성검사
-- 회원가입 중복 가입 방지
-- 회원가입 성공 화면
+<summary>**signup : 회원가입 페이지**</summary>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99522691-4fe54680-29d9-11eb-8190-778504e7fdb0.gif" width="546" height="524">
+<br>
+- 회원가입 유효성검사<br>
+<img src="https://user-images.githubusercontent.com/66121666/99522694-51af0a00-29d9-11eb-877c-d1a454f9e0d2.gif" width="546" height="524">
+<br>
+- 회원가입 중복 가입 방지<br>
+<img src="https://user-images.githubusercontent.com/66121666/99522692-507ddd00-29d9-11eb-968b-179048013a7a.gif" width="546" height="524">
+<br>
+
 </details>
 <details>
 <summary>반응형 웹 구현</summary>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99522697-5247a080-29d9-11eb-97ce-82dd57467bf0.gif" width="546" height="524">
+
 </details>
