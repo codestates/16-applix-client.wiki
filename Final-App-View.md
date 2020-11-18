@@ -82,7 +82,7 @@
 <img src="https://user-images.githubusercontent.com/66121666/99513205-b49aa400-29cd-11eb-8e0d-9766f5452afb.gif" width="546" height="524">
 </details>
 <details>
-<summary>**signup : 회원가입 페이지**</summary>
+<summary><b>signup : 회원가입 페이지</b></summary>
 <br>
 <img src="https://user-images.githubusercontent.com/66121666/99522691-4fe54680-29d9-11eb-8190-778504e7fdb0.gif" width="546" height="524">
 <br>
@@ -95,7 +95,7 @@
 
 </details>
 <details>
-<summary>반응형 웹 구현</summary>
+<summary><b>반응형 웹 구현</b></summary>
 <br>
 <img src="https://user-images.githubusercontent.com/66121666/99522697-5247a080-29d9-11eb-97ce-82dd57467bf0.gif" width="546" height="524">
 
