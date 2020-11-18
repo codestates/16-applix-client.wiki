@@ -4,16 +4,30 @@
 <summary>최희정</summary>
 
 * Position : Front-End<br />
-* Stack : NODE js, React<br />
+* Stack : HTML, CSS Javascript, React, Naver API<br />
 * Contributions
    - 프로젝트 전체적인 흐름 및 태스크 관리
+   - 프로젝트 메인 CSS 관리
+   - 기본 와이어프레임 제작
+   - 로그인
+     - 유효성 검사
+     - 아이디 기억하기
+   - 영화 목록
+     - 장르/검색 기능 구현
+     - 찜하기 기능 구현
+   - 모달창 구현
+     - 로그아웃
+     - 에러메세지
+   - input 키 이벤트 구현
 </details>
 <details>
 <summary>정현택</summary>
 
 - Position : Front-End <br />
-- Stack : NODE js, React<br />
+- Stack : HTML, CSS Javascript, React<br />
 - Contributions
+  - 기본 와이어프레임 제작
+  - 프로젝트 서브 CSS 관리
   - 회원가입
     - 이메일, 비밀번호 유효성 검사
   - 마이페이지
@@ -25,7 +39,7 @@
   - 회원 정보 수정
     - 본인 확인을 위한 비밀번호 확인 기능 추가
     - 비밀번호, 닉네임 변경 기능 추가
-  - 기본 와이어프레임 CSS 제작
+  - input 키 이벤트 구현
 </details>
 <details>
 <summary>박미진</summary>
@@ -35,6 +49,7 @@
 - Contributions
   - Basic
     - 아이디어 기획
+    - DB 스키마 디자인
 </details>
 <details>
 <summary>김종관</summary>
@@ -44,6 +59,7 @@
 - Contributions
   - Basic
     - 아이디어 기획
+    - API 문서 기획 및 작성
 </details>
 
 
