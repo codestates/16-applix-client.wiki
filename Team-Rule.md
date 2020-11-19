@@ -2,17 +2,6 @@
 [모각코]
 - [미팅룸 링크](https://meet.google.com/gfa-whrq-ddj)
 
-[배포주소]
-- S3 : http://applix-client.s3-website.ap-northeast-2.amazonaws.com
-- EC2 : http://3.35.208.49:5000
-- Test
-```
-id : 1
-email : aaa@naver.com
-password: 1111
-nickName : JK
-```
-
 ## branch 이름 형식
 
 #을 쓰면 branch 삭제/수정이 안 됩니다. 사용x
