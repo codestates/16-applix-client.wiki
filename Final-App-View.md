@@ -21,12 +21,17 @@
 <br>
 🌟 게시글 리스트 출력 및 특정 게시글 보기<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513145-a9477880-29cd-11eb-91c6-96d05bbab540.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622246-12ca9400-2a6d-11eb-900f-bb9c9f0a35b0.gif" width="546" height="524">
 <br>
 <br>
-🌟 새로운 게시글 쓰기<br>
+🌟 새로운 게시글 쓰기-이미 바꾸기<br>
 <br>
 <img src="https://user-images.githubusercontent.com/66121666/99513143-a8aee200-29cd-11eb-95b7-e7d5be1d1b49.gif" width="546" height="524">
+<br>
+<br>
+🌟 비회원 체크<br>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99622251-13fbc100-2a6d-11eb-8b90-82e1e170e6bc.gif" width="546" height="524">
 </details>
 <details>
 <summary><b>Movielist : 영화목록 페이지</b></summary>
@@ -55,60 +60,60 @@
 <details>
 <summary><b>Login : 로그인 페이지</b></summary>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513186-b1071d00-29cd-11eb-9e03-a087ee44a3c9.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622254-16f6b180-2a6d-11eb-94b5-7ec17c60a597.gif" width="546" height="524">
 <br>
 <br>
 🌟 로그인 유효성 검사<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513194-b2384a00-29cd-11eb-8e4b-c808496fcaad.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622256-1827de80-2a6d-11eb-984f-f82c4d2da94f.gif" width="546" height="524">
 <br>
 <br>
 🌟 아이디 기억하기 기능 구현<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513190-b1071d00-29cd-11eb-8c17-97c925a57570.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622255-16f6b180-2a6d-11eb-9fb7-a1656205d850.gif" width="546" height="524">
 </details>
 <details>
 <summary><b>Mypage : 마이 페이지</b></summary>
 <br>
 🌟 로그인 성공 후 마이페이지 접속화면<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513196-b2d0e080-29cd-11eb-88d5-e7791a6dabce.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622258-18c07500-2a6d-11eb-890e-9eb515739d5d.gif" width="546" height="524">
 </details>
 <details>
 <summary><b>checkpassword : 회원정보 변경 접속 전 페이지</b></summary>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99522687-4eb41980-29d9-11eb-9cf6-8f762919cd93.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622265-1b22cf00-2a6d-11eb-962c-29b5fa83ce42.gif" width="546" height="524">
 <br>
 </details>
 <details>
 <summary><b>modifyinfo : 회원정보 변경 페이지</b></summary>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513198-b3697700-29cd-11eb-9b20-3b880814d334.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622259-19590b80-2a6d-11eb-84b0-42deb780176a.gif" width="546" height="524">
 <br>
 <br>
 🌟 회원정보 변경 관련 유효성 검사<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513203-b4020d80-29cd-11eb-8820-fea1f86ec263.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622260-19f1a200-2a6d-11eb-891b-33d952399f28.gif">
 </details>
 <details>
 <summary><b>signout : 로그아웃 페이지</b></summary>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513205-b49aa400-29cd-11eb-8e0d-9766f5452afb.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622262-1a8a3880-2a6d-11eb-8097-188ab95cfee1.gif" width="546" height="524">
 </details>
 <details>
 <summary><b>signup : 회원가입 페이지</b></summary>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99522691-4fe54680-29d9-11eb-8190-778504e7fdb0.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622268-1bbb6580-2a6d-11eb-8175-cd99c6faf7b4.gif" width="546" height="524">
 <br>
 <br>
 🌟 회원가입 유효성검사<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99522694-51af0a00-29d9-11eb-877c-d1a454f9e0d2.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622273-1cec9280-2a6d-11eb-8b27-54e5a0b0673b.gif" width="546" height="524">
 <br>
 <br>
 🌟 회원가입 중복 가입 방지<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99522692-507ddd00-29d9-11eb-968b-179048013a7a.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99622269-1bbb6580-2a6d-11eb-942e-c861577b96a4.gif" width="546" height="524">
 <br>
 </details>
 <details>
