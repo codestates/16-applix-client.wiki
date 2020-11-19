@@ -52,6 +52,7 @@
     - 아이디어 기획
     - DB 스키마 디자인
     - JWT 토큰 인증 구현
+    - 로고 디자인
 </details>
 <details>
 <summary>김종관</summary>
