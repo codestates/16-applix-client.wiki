@@ -93,7 +93,7 @@
 <br>
 🌟 회원정보 변경 관련 유효성 검사<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99622260-19f1a200-2a6d-11eb-891b-33d952399f28.gif">
+<img src="https://user-images.githubusercontent.com/66121666/99622260-19f1a200-2a6d-11eb-891b-33d952399f28.gif" width="546" height="524">
 </details>
 <details>
 <summary><b>signout : 로그아웃 페이지</b></summary>
