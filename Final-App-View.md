@@ -24,9 +24,16 @@
 <img src="https://user-images.githubusercontent.com/66121666/99622246-12ca9400-2a6d-11eb-900f-bb9c9f0a35b0.gif" width="546" height="524">
 <br>
 <br>
-🌟 새로운 게시글 쓰기-이미 바꾸기<br>
+🌟 새로운 게시글 쓰기<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99513143-a8aee200-29cd-11eb-95b7-e7d5be1d1b49.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99637340-0b64b400-2a88-11eb-89b8-fb858eca2acf.gif" width="546" height="524">
+<br>
+<br>
+🌟 게시글 수정 및 삭제<br>
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99637343-0c95e100-2a88-11eb-8144-7d4b1daca707.gif" width="546" height="524">
+<br>
+<img src="https://user-images.githubusercontent.com/66121666/99637345-0d2e7780-2a88-11eb-950a-326551d520e2.gif" width="546" height="524">
 <br>
 <br>
 🌟 비회원 체크<br>
