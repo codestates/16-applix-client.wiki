@@ -113,7 +113,7 @@
 <br>
 🌟 회원가입 중복 가입 방지<br>
 <br>
-<img src="https://user-images.githubusercontent.com/66121666/99622269-1bbb6580-2a6d-11eb-942e-c861577b96a4.gif" width="546" height="524">
+<img src="https://user-images.githubusercontent.com/66121666/99623938-8ae68900-2a70-11eb-9e1d-3c221e8b3778.gif" width="546" height="524">
 <br>
 </details>
 <details>
