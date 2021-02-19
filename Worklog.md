@@ -46,24 +46,31 @@
 <summary>박미진</summary>
 
 - Position : Back-End<br />
-- Stack : NODE js, EXPRESS, MYSql, Sequelize, JWT<br />
+- Stack : NODE js, EXPRESS, MYSql, Sequelize <br />
 - Contributions
   - Basic
     - 아이디어 기획
     - DB 스키마 디자인
-    - JWT 토큰 인증 구현
     - 로고 디자인
 </details>
 <details>
 <summary>김종관</summary>
 
 - Position : Back-End<br />
-- Stack : NODE js, EXPRESS, MYSql, Sequelize, JWT<br />
+- Stack : NODE js, EXPRESS, MYSql, Sequelize, JWT, AWS<br />
 - Contributions
   - Basic
     - 아이디어 기획
     - API 문서 기획 및 작성
+  - implementation
+    - Server setting
+    - MVC pattern 구현
+    - Server Routing 구현
     - JWT 토큰 인증 구현
+    - 로그인, 로그아웃, 회원가입, 비밀번호 변경 API 구현
+    - 게시판, read, write, update, delete API 구현
+    - AWS(EC2, RDS) 생성 및 관리
+ 
 </details>
 
 
